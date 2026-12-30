@@ -51,7 +51,7 @@ function go(n){n=Math.max(0,Math.min(WORDS.length-1,n));if(n===v||locked)return;
   views[v].style.setProperty('--dir',-dir);views[n].style.setProperty('--dir',dir);
   views[v].classList.remove('on');word.classList.add('out');v=n;if(n===1)setProd(dir>0?0:1);stage.dataset.v=n;
   menu.forEach((b,i)=>b.classList.toggle('on',i===n));dots.forEach((b,i)=>b.classList.toggle('on',i===n));
-  $('#count').textContent=String(n+1).padStart(2,'0');$('#hint').innerHTML=n===WORDS.length-1?'scroll <i>↑</i>':'scroll <i>↓</i>';
+  $('#hint').innerHTML=n===WORDS.length-1?'scroll <i>↑</i>':'scroll <i>↓</i>';
   setTimeout(()=>{letters(WORDS[n]);word.classList.remove('out');fit();views[n].classList.add('on');if(n===2)requestAnimationFrame(()=>{sizeDeck();layoutDeck()})},still?0:240);
   setTimeout(()=>locked=false,still?50:850)}
 {let n=0;const split=el=>[...el.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){f.append(' ');return}const w=document.createElement('span');w.className='w';w.style.setProperty('--i',n++);w.textContent=t;f.append(w)});c.replaceWith(f)}else split(c)});
