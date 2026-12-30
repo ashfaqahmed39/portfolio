@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Dependencies and test output, if tooling is added later
+node_modules/
+test-results/
+playwright-report/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example

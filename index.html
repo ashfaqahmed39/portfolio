@@ -1,300 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X_UA_Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@200&display=swap" rel="stylesheet">
-<style>
-    @import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@200&display=swap');
-    /* Expandable "Learn more" content */
-    .more-content{display:none;margin-top:12px;padding:10px;border-left:3px solid #00eeff;background:rgba(0,0,0,0.02)}
-    .more-content.show{display:block}
-    .more-content ul{margin:0;padding-left:18px}
-    .more-content li{margin-bottom:6px}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashfaq Ahmed, SQA Engineer</title>
+<meta name="description" content="Ashfaq Ahmed is a Software Quality Assurance engineer in Dhaka. Manual and automation testing for web, mobile and AI products, and the maker of Pixel Perfect UI and Test360.">
+<meta property="og:title" content="Ashfaq Ahmed, SQA Engineer">
+<meta property="og:description" content="Manual and automation testing for web, mobile and AI products. Maker of Pixel Perfect UI and Test360.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#131312">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header class="header">
-        <a href="#" class="logo">Portfolio</a>
-        <nav class="navbar">
-            <ul id="sidemenu">
-                <i class='bx bx-window-close'style='margin-left:20px'onclick="closemenu()" ></i>
-                <li><a href="#">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#contact">Contact</a></li>
-                
-            </ul>
-            <i class='bx bx-menu' style='color:#ffffff' onclick="openmenu()" ></i>
-        </nav>
-    </header>
-    <section class="home">
-        <div class="home-content">
-            <h3>Hello,its me</h3>
-            <h1>Ashfaq Ahmed</h1>
-            <h3>And I'm a <span class="text"></span></h3>
-            <p>Expertise is to test software and mobile app by manual and automation testing ensuring quality with perfection
-            </p>
-            <div class="home-sci">
-                <a href="https://facebook.com/" style="--i:7"><i class='bx bxl-facebook'></i></a>
-                <a href="https://instagram.com/" style="--i:8"><i class='bx bxl-instagram'></i></a>
-                <a href="#" style="--i:9"><i class='bx bxl-whatsapp'></i></a>
-                <a href="https://bd.linkedin.com/" style="--i:10"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://twitter.com/" style="--i:11"><i class='bx bxl-twitter'></i></a>
-            </div>
-            <a href="#about" class="btn-box">More About Me</a>
-        </div>
-        </div>
-        <span class="home-imgHover"></span>
-    </section>
 
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="about-img">
-                    <img src="Images/3.png">
-                </div>
-                <div class="about-col-2">
-                    <h2>About<span>Me</span></h2>
-                    <br>
-                    <p>I am a SQA Engineer with a passion for software quality assurance and testing. I am an excellent communicator and brings a strong technical aptitude to the team. I have a good knowledge in testing development and release processes, developing test plans and executing test cases.I am  also interested in fornt end developing</p>
-                    <div class="tab-titles">
-                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
-                        <p class="tab-links" onclick="opentab('cetifications')">Certifications</p>
-                        <p class="tab-links" onclick="opentab('education')">Education</p>
-                        <p class="tab-links" onclick="opentab('sports')">Sports</p>
-                    </div>
-                    <div class="tab-contents active-tab" id="skills">
-                        <ul>
-                            <li><span>Automation Tools</span><br><p>Selenium,Playwright,Appium,Cypress</p></li>
-                            <li><span>Load Test Tools</span><br><p>JMeter,Locust</p></li>
-                            <li><span>API Test Tools</span><br><p>Postman,Swagger</p></li>
-                            <li><span>Project Management Tools</span><br><p>Jira,Notion</p></li>
-                            <li><span>Programming Languages</span><br><p>C, C++, Java, Javascript,Python</p></li>
-                        </ul>
-                    </div>
-                    <div class="tab-contents" id="cetifications">
-                        <ul>
-                            <li><span>Course on Software Testing and Quality Assurance</span><br><p>Institute- BASIS
-                                Institute of Technology & Management (BITM)</p></li>
-                            <li><span>Complete Quality Assurance Course –QA from scratch</span><br><p>Institute- UDEMY</p></li>
+<main class="stage" id="stage" data-v="0">
+  <nav class="nav">
+    <div class="logo" aria-label="ashfaq"><b>&gt;_</b><span id="lname">ashfaq</span><i></i></div>
+    <span class="mono motto">// break it before your users do</span>
+    <div class="menu" id="menu"><button class="on"><b>01</b>Index</button><button><b>02</b>Products</button><button><b>03</b>Work</button><button><b>04</b>Code</button><button><b>05</b>About</button><button><b>06</b>Contact</button></div>
+    <div class="pal"><div class="ctl"><button class="sw0" id="palBtn" aria-label="Change colour" aria-expanded="false" aria-controls="palPop"><i></i></button><button class="look" id="look" aria-label="Switch theme">Light</button></div>
+      <div class="pop" id="palPop" hidden>
+        <div class="mono">Colour</div>
+        <div class="sws" id="sws" role="radiogroup" aria-label="Accent colour"></div>
+        <label class="cust" for="custIn"><span class="ring" id="custRing"></span><span>Custom</span><input type="color" id="custIn" value="#cdf24b"><span class="mono" id="custHex">#CDF24B</span></label>
+        <div class="mono">Theme</div>
+        <div class="seg wide" id="themeSeg"><button class="on" data-t="dark">Dark</button><button data-t="light">Light</button></div>
+      </div></div>
+      </nav>
+  <h1 class="giant word" id="word" aria-live="polite"></h1>
+  <div class="ghostn" id="ghostn" aria-hidden="true">AHMED</div>
+  <img class="me" src="Images/ashfaq-cutout.webp" alt="Ashfaq Ahmed, arms crossed, in a suit">
 
-                        </ul>
-                    </div>
-                    <div class="tab-contents" id="education">
-                        <ul>
-                            <li><span>BACHELOR OF SCIENCE IN COMPUTER SCIENCE AND ENGINEERING (B.Sc)</span><br><p>Canadian
-                                University of Bangladesh (CUB) | 2019 – 2023</p>
-                                <p>CGPA: 3.90/4.00 </p>
-                            </li>
-                            <li><span>GENERAL EDUCATION DEPARTMENT (GED)</span><br><p>PIE International Education |
-                                2019</p>
-                                <p>PERCENTAGE:79.6/100 </p>
-                            </li>
-                            <li><span>INDIAN CERTIFICATE OF SECONDARY EDUCATION (ICSE)</span><br><p>ST.Anthony’s School |
-                                2017</p><p>PERCENTAGE:89.6/100 </p>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="tab-contents " id="sports">
-                        <ul>
-                            <li><span>Badminton</span><br><p>-National Player of Bangladesh<br>-NSU Inter University Sports Carnival 2023 (Men's Singles-CHAMPION)<br>-CUB Intra University 2022(Men's Singles,Doubles-CHAMPION)<br>-Mirpur DOHS 2017-2023 (Men's Singles,Doubles-CHAMPION)<br>-Inter DOHS 2018(Men's Singles,Doubles-CHAMPION)</p></li>
-                            <li><span>Other Sports</span><br><p>Table Tennis,Cricket,Football</p></li>
-                            
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <section class="view on" aria-label="Index">
+    <div class="bl">
+      <div class="mono">// sqa engineer · dhaka</div>
+      <div class="lines"><div>I test it.</div><div>I <span class="selbox" id="sel">break<span class="tag" id="selTag" style="left:calc(100% + 8px);top:-9px"></span></span> it.</div><div>I ship it.</div></div>
+      <div class="mono status">At Vivasoft since November 2022</div>
     </div>
-    <script>
-        var tablinks = document.getElementsByClassName("tab-links");
-        var tabcontents = document.getElementsByClassName("tab-contents");
-
-        function opentab(tabname) {
-            for (tablink of tablinks) {
-                tablink.classList.remove("active-link");
-            }
-            for (tabcontent of tabcontents) {
-                tabcontent.classList.remove("active-tab");
-            }
-            event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add("active-tab");
-        }
-
-
-    </script>
-    <section>
-        <div class="services" id="services">
-            <div class="container">
-                <h1 class="sub-title">My<span>Services</span></h1>
-                <div class="services-list">
-                    <div>
-                        <i class='bx bx-bug' style='color:#00eeff'></i>
-                        <h2>Manual QA & Exploratory Testing</h2>
-                            <p>I test features like a real user and find edge cases before customers do. You’ll get clear bug reports, strong coverage, and confident releases.</p>
-                            <a href="#" class="read learn-more" data-target="service1-more">Learn more</a>
-                            <div id="service1-more" class="more-content" aria-hidden="true">
-                                <strong>What I deliver</strong>
-                                <ul>
-                                    <li>Test scenarios, test cases, and checklists</li>
-                                    <li>Exploratory testing + risk-based coverage</li>
-                                    <li>High-quality bug reporting with steps, evidence, and severity</li>
-                                </ul>
-                            </div>
-                    </div>
-                    <div>
-                        <i class='bx bx-crop' style='color:#00eeff'></i>
-                        <h2>Test Automation</h2>
-                        <p>I automate repetitive tasks and create robust test scripts to ensure software quality. You'll get faster feedback, reduced manual effort, and reliable regression testing.</p>
-                        <a href="#" class="read learn-more" data-target="service2-more">Learn more</a>
-                        <div id="service2-more" class="more-content" aria-hidden="true">
-                            <strong>What I deliver</strong>
-                            <ul>
-                                <li>Automated test scripts in js/Java</li>
-                                <li>CI/CD integration for automated testing</li>
-                                <li>Test framework setup and maintenance</li>
-                                <li>Ui automation , web automation , app automation</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div>
-                        <i class='bx bx-code' style='color:#00eeff'></i>
-
-                        <h2>API Testing & Performance Testing</h2>
-                        <p>I test APIs and performance to ensure your software is fast, reliable, and scalable. You'll get comprehensive API testing and performance analysis to identify bottlenecks and optimize your system.</p>
-                        <a href="#" class="read learn-more" data-target="service3-more">Learn more</a>
-                        <div id="service3-more" class="more-content" aria-hidden="true">
-                            <strong>What I deliver</strong>
-                            <ul>
-                                <li>API testing with Postman, REST Assured</li>
-                                <li>Performance testing with JMeter, Locust</li>
-                                <li>Performance analysis and optimization recommendations</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <div id="portfolio">
-        <div class="container">
-            <h1 class="sub-title">My<span>Work</span></h1>
-            <div class="work-list">
-                <div class="work">
-                    <img src="Images/4.png">
-                    <div class="layer">
-                        <h3>Software testing</h3>
-                        <p></p>
-                        <a href="#"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="Images/5.jpg">
-                    <div class="layer">
-                        <h3>Hostel Hub</h3>
-                        <p>Hostel Hub is a complete solution that will be offered to hostel businesses. This system can be used for managing various activities in the hostel.</p>
-                        <a href="https://hostel-hub-client.vercel.app/"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="Images/7.jpg">
-                    <div class="layer">
-                        <h3>Playwright UI Automation Framework</h3>
-                        <p>End-to-end UI automation with Page Object Model, reusable login states, and stable locators. Includes reports and CI-ready execution.</p>
-                        <a href="https://github.com/ashfaqahmed39/visual-regression-testing-boilerplate-customFramework"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-                <div class="work">
-                    <img src="Images/6.jpg">
-                    <div class="layer">
-                        <h3>Performance Testing(Locust)</h3>
-                        <p>Performance testing with Locust, including load simulation and analysis.</p>
-                        <a href="https://github.com/ashfaqahmed39/loadTest-Locust-python"><i class='bx bx-link-external'></i></a>
-                    </div>
-                </div>
-                
-            </div>
-            <a href="https://github.com/ashfaqahmed39?tab=repositories" class="btn-box1" target="_blank" rel="noopener noreferrer">See More</a>
-            
-        </div>
-        
+    <div class="br">
+      <p class="selbox intro" id="intro"><span class="tag">Typing</span><span id="typed">Hi, I'm Ashfaq. I test web, mobile and AI products by hand and with code, and I build my own tools to do it faster.</span><span class="caret"></span></p>
+      <div class="btns"><button class="btn go" data-go="1">See my products <i>→</i></button><button class="btn" data-go="5">Start a conversation <i>↗</i></button></div>
     </div>
-    <div id="contact">
-        <div class="container">
-            <div class="row">
-                <div class="contact-left">
-                    <h1 class="sub-title">Contact<span>Me</span></h1>
-                    <p><i class='bx bxl-gmail'></i> ashfaqahmed3339@gmail.com</p>
-                    <p><i class='bx bx-phone-call'></i> +8801711317553</p>
-                    <div class="social-icons">
-                        <a href="https://www.facebook.com/" style="--i:7"><i class='bx bxl-facebook'></i></a>
-                        <a href="https://www.instagram.com/" style="--i:8"><i class='bx bxl-instagram'></i></a>
-                        <a href="#" style="--i:9"><i class='bx bxl-whatsapp'></i></a>
-                        <a href="https://bd.linkedin.com/" style="--i:10"><i class='bx bxl-linkedin'></i></a>
-                        <a href="https://x.com/ashfaqahmed3339?s=21" style="--i:11"><i class='bx bxl-twitter'></i></a>
-                    </div>
-                    <a href="Images/Ashfaq_CV.pdf" download class="btn-box">Download CV</a>
-                </div>
-                <div class="contact-right">
-                    <form name="submit-to-google-sheet">
-                        <input type="text" name="Name" placeholder="Your Name" required>
-                        <input type="email" name="Email" placeholder="Your Email" required>
-                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
-                        <button type="submit" class="btn-box">Submit</button>
-                    </form>
-                    <span id="msg"></span>
-                </div>
+  </section>
 
-            </div>
-            
-        </div>
-        <div class="copyright">
-            <p>Copyright @Portfolio Made by Ashfaq Ahmed</p>
-        </div>
+  <section class="view" aria-label="Products"><div class="body prods" id="prods">
+    <div class="ptabs" role="tablist" aria-label="Products">
+      <button class="ptab on" role="tab" aria-selected="true" data-p="0"><img src="Images/pixel-perfect-ui.svg" alt=""><span><small>product 01 · figma vs live</small><b>Pixel Perfect UI</b></span><em>design checker</em><u></u></button>
+      <button class="ptab" role="tab" aria-selected="false" data-p="1"><img src="Images/test360.svg" alt=""><span><small>product 02 · testing dashboard</small><b>Test360</b></span><em>test platform</em><u></u></button>
     </div>
-    <script>
-        var sidemenu=document.getElementById("sidemenu");
+    <div class="pstack" id="pstack">
+    <article class="prod on" style="--side:-1"><div class="pleft spec">
+        <div class="sr"><h3><img class="fav" src="Images/pixel-perfect-ui.svg" alt="">Pixel Perfect UI</h3></div>
+        <div class="sr d"><small class="mono">what it is</small><p>Compares a design with what was built, on the web or in an app, and reports each colour, type, spacing and size mismatch.</p></div>
+        <div class="sr g"><small class="mono">what you get</small><ul><li>Figma or an image, against a website or app</li><li>Four ways to review the differences</li><li>PDF, HTML and CSV reports</li></ul></div>
+        <div class="sr h"><small class="mono">how to use the demo</small><ol><li>Choose a design reference, then what to compare it with.</li><li>Pick a review mode under the picture.</li></ol></div>
+        <div class="sr b"><small class="mono">built with</small><div class="chips"><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Docker</span></div></div>
+        <div class="sr l"><a class="btn go visit" href="https://pixelperfectui.io/" target="_blank" rel="noopener">pixelperfectui.io <i>↗</i></a></div></div>
+      <div class="grow"><div class="wt mono"><u></u><u></u><u></u>live demo · drag the divider</div>
+        <div class="hows"><p class="how"><b>1.</b> Choose a design reference, then what to compare it with.</p><p class="how"><b>2.</b> Pick a review mode under the picture.</p></div>
+        <div class="segs"><div class="seg" id="segRef" role="group" aria-label="Design reference"></div><span class="join" aria-hidden="true"></span><div class="seg" id="segTgt" role="group" aria-label="What to compare"></div></div>
+        <div class="ctop"><span class="tag" id="tagRef" style="--k:var(--lime)">Figma</span><span class="mono" id="cmpCap">Drag the divider to compare the two.</span><span class="tag" id="tagTgt" style="--k:#ff7a59">Website · 3 issues</span></div>
+        <div class="cmp" id="cmp" data-mode="split"><div class="lay liv"></div><div class="lay fig"></div><div class="bar"></div><input type="range" min="0" max="100" value="30" id="cmpIn" aria-label="Compare design and build"></div>
+        <div class="seg wide" id="modes" role="group" aria-label="Review mode"></div></div></article>
+    <article class="prod" style="--side:1"><div class="pleft spec">
+        <div class="sr"><h3><img class="fav" src="Images/test360.svg" alt="">Test360</h3></div>
+        <div class="sr d"><small class="mono">what it is</small><p>One dashboard for AI-assisted QA, security, performance and accessibility testing, plus benchmarking and red teaming of AI assistants.</p></div>
+        <div class="sr g"><small class="mono">what you get</small><ul><li>Seven testing areas in one place</li><li>Runs local AI models, no paid APIs needed</li><li>Reports, history and comparisons</li></ul></div>
+        <div class="sr b"><small class="mono">built with</small><div class="chips"><span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>Celery</span><span>Redis</span></div></div>
+        <div class="sr l"><a class="btn go visit" href="https://test360.vivasoftltd.dev/" target="_blank" rel="noopener">test360.vivasoftltd.dev <i>↗</i></a></div></div>
+      <div class="grow"><div class="wt mono"><u></u><u></u><u></u>live demo · pick a testing area</div><div class="t3"><div class="tlist" id="tabs" role="tablist" aria-label="Testing areas"></div>
+          <div class="tpanel" id="tpanel"><div class="thead"><h4 id="tName"></h4><div class="tchips" id="tChips"></div></div><p class="tabtxt" id="tabtxt"></p><ul class="tmore" id="tMore"></ul>
+            <div class="run"><span class="mono tsl">How a run goes · click to replay</span><button class="steps" id="steps" aria-label="Replay the run"></button></div></div></div></div></article>
+    </div>
+  </div></section>
 
-        function openmenu(){
-            sidemenu.style.right="0";
-        }
-        function closemenu(){
-            sidemenu.style.right="-200px"
-        }
-    </script>
+  <section class="view" aria-label="Work"><div class="body road">
+    <div class="rail"><div class="yflip" id="yflip" aria-live="polite"></div><div class="tl" id="tl"></div>
+      </div>
+    <div class="deck" id="deck"></div>
+    <div class="pn"><button id="wPrev" aria-label="Previous project">←</button><div class="wdots" id="wDots"></div><span class="mono" id="wCount"></span><button id="wNext" aria-label="Next project">→</button></div>
+  </div></section>
 
-    <script src="main.js"></script>
-    <script>
-        const scriptURL = 'https://script.google.com/macros/s/AKfycby5HBPmsSBiFlDozxtc9VLzriek3i1W5Z953LtxNF01g3G2wlfAEdxg0RodZgYddjYt/exec'
-        const form = document.forms['submit-to-google-sheet']
-        const msg=document.getElementById("msg")
-        form.addEventListener('submit', e => {
-          e.preventDefault()
-          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-            .then(response => {
-               msg.innerHTML="Message Sent Successfully" 
-               setTimeout(function(){
-                msg.innerHTML=""
-               },5000)
-               form.reset()
-            })
-            .catch(error => console.error('Error!', error.message))
-        })
-      </script>
+  <section class="view" aria-label="Code"><svg class="gmark" viewBox="0 0 300 200" aria-hidden="true"><path pathLength="1" d="M20 150H280"/><path pathLength="1" d="M70 150C100 150 100 90 130 90H200C230 90 230 150 250 150"/><path pathLength="1" d="M150 90C175 90 175 40 200 40H270"/><g><circle cx="20" cy="150" r="9"/><circle cx="70" cy="150" r="9"/><circle cx="130" cy="90" r="9"/><circle cx="200" cy="90" r="9"/><circle cx="200" cy="40" r="9"/><circle cx="270" cy="40" r="9"/><circle cx="160" cy="150" r="9"/><circle cx="250" cy="150" r="12"/><circle cx="280" cy="150" r="5"/></g></svg><div class="body code">
+    <div class="ide"><aside class="exp"><span class="mono" data-ic="branch">ashfaqahmed39 on GitHub</span><div id="rlist"></div>
+        <small class="rpriv mono" data-ic="lock">More projects are in private repositories.</small><a class="btn go visit" href="https://github.com/ashfaqahmed39?tab=repositories" target="_blank" rel="noopener" data-ic="branch"><span style="margin-right:auto">All repositories</span><i>↗</i></a></aside>
+      <div class="rstage" id="rstage"><div class="rbox"><div class="rtilt" id="rtilt"></div>
+        <div class="rnav"><button id="rPrev" aria-label="Previous repository">←</button><div class="rdots" id="rDots"></div><button id="rNext" aria-label="Next repository">→</button><span class="mono" id="rCount"></span><a class="mono" href="https://github.com/ashfaqahmed39?tab=repositories" target="_blank" rel="noopener">all repos ↗</a></div><small class="rpriv rpriv2 mono" data-ic="lock">More projects are in private repositories.</small></div></div></div>
+    <div class="marq" aria-hidden="true"><div><span>Playwright</span><span>Appium</span><span>Cypress</span><span>Selenium</span><span>Maestro</span><span>TypeScript</span><span>Postman</span><span>REST Assured</span><span>JMeter</span><span>Locust</span><span>k6</span><span>Gatling</span><span>Burp Suite</span><span>GitHub Actions</span><span>GitLab CI</span><span>SQL</span><span>Playwright</span><span>Appium</span><span>Cypress</span><span>Selenium</span><span>Maestro</span><span>TypeScript</span><span>Postman</span><span>REST Assured</span><span>JMeter</span><span>Locust</span><span>k6</span><span>Gatling</span><span>Burp Suite</span><span>GitHub Actions</span><span>GitLab CI</span><span>SQL</span></div></div>
+  </div></section>
+
+  <section class="view" aria-label="About"><div class="body about">
+    <p class="big">I am a Software Quality Assurance engineer in Dhaka with four years of manual and automation testing across web, mobile and AI products. I build the frameworks, write the cases and <em>ship my own testing</em> <span style="white-space:nowrap"><em>tools</em>.</span></p>
+    <div class="facts">
+      <div><span class="mono">role</span><p>SQA Engineer L-I, Vivasoft Limited, since November 2022</p></div>
+      <div><span class="mono">education</span><p>B.Sc. in Computer Science and Engineering, Canadian University of Bangladesh, CGPA 3.90 of 4.00</p></div>
+      <div><span class="mono">courses</span><p>Software Testing and QA at BITM, and the Complete QA Course on Udemy, both 2023</p></div>
+      <div><span class="mono">badminton</span><p>Played at the national level from 2017 to 2022</p></div>
+    </div>
+  </div></section>
+
+  <section class="view" aria-label="Contact"><div class="body talk" id="talk">
+    <div class="cts">
+      <a class="ct k1" style="--s:1;--z:-2deg;--d:1.5;--i:0" href="mailto:ashfaqahmed3339@gmail.com"><span class="cti"><i class="ctb" data-ic="mail"></i><small class="mono">email</small><b>ashfaqahmed3339<wbr>@gmail.com</b><em>↗</em></span></a>
+      <a class="ct k2" style="--s:1;--z:2deg;--d:.8;--i:1" href="tel:+8801711317553"><span class="cti"><i class="ctb" data-ic="phone"></i><small class="mono">phone</small><b>+880 1711 317553</b><em>↗</em></span></a>
+      <a class="ct k3" style="--s:-1;--z:2deg;--d:.9;--i:2" href="https://www.linkedin.com/in/ashfaq-ahmed-sqa/" target="_blank" rel="noopener"><span class="cti"><i class="ctb" data-ic="user"></i><small class="mono">linkedin</small><b>LinkedIn profile</b><em>↗</em></span></a>
+      <a class="ct k4" style="--s:-1;--z:-2deg;--d:1.4;--i:3" href="https://github.com/ashfaqahmed39" target="_blank" rel="noopener"><span class="cti"><i class="ctb" data-ic="code"></i><small class="mono">github</small><b>GitHub repositories</b><em>↗</em></span></a>
+    </div>
+    <span class="mono">// found a bug you cannot catch?</span>
+    <a class="btn go cvb" id="cvb" href="Images/Ashfaq-Ahmed-CV.pdf" download="Ashfaq-Ahmed-CV.pdf"><span>Download CV</span><i>↓</i></a>
+  </div></section>
+
+  <div class="dots" id="dots" role="tablist" aria-label="Views"></div>
+  <div class="stat">
+    <div class="room"><em id="bugn">0 bugs caught</em></div>
+  </div>
+  <div class="foot mono"><b id="count">01</b> / 06 &nbsp; <span id="hint">scroll <i>↓</i></span></div>
+</main>
+
+<div id="curs" aria-hidden="true"></div>
+
+<script src="main.js"></script>
 </body>
-
-
 </html>
